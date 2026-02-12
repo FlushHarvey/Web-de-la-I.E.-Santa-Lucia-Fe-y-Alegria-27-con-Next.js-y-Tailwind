@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 10%;
+
+  /* Modern Institutional Reds */
+  --primary: 358 79% 43%;
+  /* #C4161C */
+  --primary-foreground: 0 0% 100%;
+
+  /* Soft red surfaces instead of gray */
+  --muted: 357 100% 96%;
+  /* #FDE8E9 */
+  --muted-foreground: 0 0% 12%;
+  /* ink-ish */
+
+  --secondary: 357 100% 96%;
+  --secondary-foreground: 0 0% 10%;
+
+  --accent: 357 100% 96%;
+  --accent-foreground: 0 0% 10%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 0 0% 92%;
+  --input: 0 0% 92%;
+  --ring: 358 79% 43%;
+
+  --radius: 1rem;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
